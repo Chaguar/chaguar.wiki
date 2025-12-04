@@ -26,3 +26,5 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 - Latest updates
 - Fabric meets EVM
 - Questions
+
+[Recording](https://zoom.us/rec/play/G_qBoTQhpQtxH7o9bN0Xg1O485dOwYU1hI98V1ttBtr_h3X1liYjObnenlGZBns9HbZiQjt5RP2r5tio.mhlIdbNS79S6lUI-?eagerLoadZvaPages=sidemenu.billing.plan_management&accessLevel=meeting&canPlayFromShare=true&from=share_recording_detail&continueMode=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Fzoom.us%2Frec%2Fshare%2F1CIjixZkmq5I_pJKVUd3lkWs9X4F6bjJvJMrDtY2ajOXQ2zmU499yRIwzxDW39im.5yo4w56-lErUwloh)
