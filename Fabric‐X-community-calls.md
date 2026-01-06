@@ -17,7 +17,10 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 ### 07.01.2026
 
-- TBD
+- Updates on Fabric meets EVM
+- Updates of Fabric-X Ansible collections
+- Fabric-X-Orderer performance testing
+- Fabric-X Blockchain explorer
 
 ## Past meetings
 
