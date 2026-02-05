@@ -15,14 +15,18 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 ## Upcoming meeting
 
+### 18.02.2026
+
+- TBD
+
+## Past meetings
+
 ### 07.01.2026
 
 - Updates on Fabric meets EVM
 - Updates of Fabric-X Ansible collections
 - Fabric-X-Orderer performance testing
 - Fabric-X Blockchain explorer
-
-## Past meetings
 
 ### 03.12.2025
 
