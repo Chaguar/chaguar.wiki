@@ -17,7 +17,7 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 ### 18.02.2026
 
-- TBD
+- Ecosystem Talk: GoLedger (https://goledger.io/en/) / CC-Tools (https://github.com/hyperledger-labs/cc-tools-demo/); Speaker Sam Venzi~
 
 ## Past meetings
 
@@ -36,7 +36,7 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
   [Recording](https://zoom.us/rec/play/G_qBoTQhpQtxH7o9bN0Xg1O485dOwYU1hI98V1ttBtr_h3X1liYjObnenlGZBns9HbZiQjt5RP2r5tio.mhlIdbNS79S6lUI-?eagerLoadZvaPages=sidemenu.billing.plan_management&accessLevel=meeting&canPlayFromShare=true&from=share_recording_detail&continueMode=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Fzoom.us%2Frec%2Fshare%2F1CIjixZkmq5I_pJKVUd3lkWs9X4F6bjJvJMrDtY2ajOXQ2zmU499yRIwzxDW39im.5yo4w56-lErUwloh)
 
-## Invited topic proposals
+## Invited Ecosystem Talks
 
 This is a list of ideas for invited topics for the Fabric(-x) community call. 
 The motivation is to give the community the opportunity to speak about their work and explore collaboration within Fabric(-x) ecosystem.
@@ -45,7 +45,7 @@ Topic proposals:
 
 - Fablo (https://github.com/hyperledger-labs/fablo); Speaker: Great
 - Bevel (https://github.com/hyperledger-bevel/bevel); Speaker: Aditya Agarwal
-- GoLedger (https://goledger.io/en/) / CC-Tools (https://github.com/hyperledger-labs/cc-tools-demo/); Speaker Sam Venzi
+- ~GoLedger (https://goledger.io/en/) / CC-Tools (https://github.com/hyperledger-labs/cc-tools-demo/); Speaker Sam Venzi~
 - cbweb3 (https://github.com/LF-Decentralized-Trust-labs/cbweb3); Speaker TBD
 
 Please add more ...
