@@ -40,6 +40,7 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 This is a list of ideas for invited topics for the Fabric(-x) community call. 
 The motivation is to give the community the opportunity to speak about their work and explore collaboration within Fabric(-x) ecosystem.
+We target a 15min presentation with 5min discussion - however we can be flexible depending on the individual agenda of the day.
 
 Topic proposals:
 
