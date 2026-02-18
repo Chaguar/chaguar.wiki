@@ -17,6 +17,7 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 ### 18.02.2026
 
+- Fabric-X Version compatibility matrix
 - Ecosystem Talk: GoLedger (https://goledger.io/en/) / CC-Tools (https://github.com/hyperledger-labs/cc-tools-demo/); Speaker Sam Venzi
 
 ## Past meetings
