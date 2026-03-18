@@ -17,7 +17,9 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 ### 18.03.2026
 
-TBD
+- Fabric v3.1.4 updates
+- Fabric EVM RFC
+- Client SDK RFC
 
 ## Past meetings
 
