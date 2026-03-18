@@ -18,8 +18,9 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 ### 18.03.2026
 
 - Fabric v3.1.4 updates
-- Fabric EVM RFC
+- Fabric Gateway RFC
 - Client SDK RFC
+- Fabric EVM RFC
 
 ## Past meetings
 
