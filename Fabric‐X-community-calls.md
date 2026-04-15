@@ -15,6 +15,10 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 ## Upcoming meeting
 
+### 20.05.2026
+
+## Past meetings
+
 ### 15.04.2026
 
 Component Updates:
@@ -29,9 +33,6 @@ Mentorship programs
 - LFDT - Fabric-x EVM Compatibility
 - LFDT - Implementation of a ZK-SNARK Token Driver for Hyperledger Fabric using gnark
 - LFDT - Hyperledger Fabric Token SDK Sample: Update and Feature Completion
-
-
-## Past meetings
 
 ### 18.03.2026
 
