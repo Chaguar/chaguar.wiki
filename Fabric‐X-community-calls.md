@@ -15,14 +15,30 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 ## Upcoming meeting
 
+### 15.04.2026
+
+Component Updates:
+- Orderer v1
+- Committer v1
+- FTS
+
+Mentorship programs
+- LFDT - Hyperledger Fabric to Fabric-X Ledger Migration Tool
+- LFDT - Exploring Chaincode Support for Hyperledger Fabric-X
+- LFDT - Fablo: Add support for Fabric-X
+- LFDT - Fabric-x EVM Compatibility
+- LFDT - Implementation of a ZK-SNARK Token Driver for Hyperledger Fabric using gnark
+- LFDT - Hyperledger Fabric Token SDK Sample: Update and Feature Completion
+
+
+## Past meetings
+
 ### 18.03.2026
 
 - Fabric v3.1.4 updates
 - Fabric Gateway RFC
 - Client SDK RFC
 - Fabric EVM RFC
-
-## Past meetings
 
 ### 18.02.2026
 
