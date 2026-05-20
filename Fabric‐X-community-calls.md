@@ -15,10 +15,12 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 ## Upcoming meeting
 
+### 17.06.2026
+- Fabric-X EVM demo
+
 ### 20.05.2026
 - Fabric-X is going 1.0.0
 - New home for documentation 
-- EVM demo
 - Chainlaunch demo
 
 ## Past meetings
