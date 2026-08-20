@@ -15,11 +15,22 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 ## Upcoming meeting
 
+### 16.08.2026
+
+## Past meetings
+### 19.08.2026
+- Report on internship: Panurus meets EVM
+- Report on internship: Chaincode support for Fabric-X
+
+### 15.07.2026
+- Introduction of Panurus project
+- Fabric-X Orderer: v1.0.4
+- Fabric-X Committer: v1.0.3
+- Alloy: log collector in Ansible deployment scripts
+
 ### 17.06.2026
 - Fabric-X EVM demo
 - Fabric-X Blockchain Explorer
-
-## Past meetings
 
 ### 20.05.2026
 - Fabric-X is going 1.0.0
