@@ -17,9 +17,9 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 ### 16.08.2026
 
-- `fxadmin` - tool for Fabric-X administration. Demo of reconfiguration flow and plans
+- ZK-Snark Token Driver for Panurus @ Ankit Baidsen (LFDT-mentorship)
+- `fxadmin` - tool for Fabric-X administration. Demo of reconfiguration flow and plans @ May Buzaglo
 - Latest component updates
-- Report on LFDT-mentorship
 
 ## Past meetings
 ### 19.08.2026
