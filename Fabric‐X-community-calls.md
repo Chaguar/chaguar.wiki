@@ -19,12 +19,12 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 - `fxadmin` - tool for Fabric-X administration. Demo of reconfiguration flow and plans
 - Latest component updates
-- Report on internship
+- Report on LFDT-mentorship
 
 ## Past meetings
 ### 19.08.2026
-- Report on internship: Panurus meets EVM
-- Report on internship: Chaincode support for Fabric-X
+- Report on LFDT-mentorship: Panurus meets EVM
+- Report on LFDT-mentorship: Chaincode support for Fabric-X
 
 ### 15.07.2026
 - Introduction of Panurus project
