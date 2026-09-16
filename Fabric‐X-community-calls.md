@@ -17,6 +17,10 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 ### 16.08.2026
 
+- `fxadmin` - tool for Fabric-X administration. Demo of reconfiguration flow and plans
+- Latest component updates
+- Report on internship
+
 ## Past meetings
 ### 19.08.2026
 - Report on internship: Panurus meets EVM
