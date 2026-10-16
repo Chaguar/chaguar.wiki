@@ -15,13 +15,18 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 ## Upcoming meeting
 
+### 21.10.2026
+
+- RFC discussion: Chaincode support for Fabric-X @ Ayush Kumar Gaur
+
+## Past meetings
+
 ### 16.08.2026
 
 - ZK-Snark Token Driver for Panurus @ Ankit Baidsen (LFDT-mentorship)
 - `fxadmin` - tool for Fabric-X administration. Demo of reconfiguration flow and plans @ May Buzaglo
 - Latest component updates
 
-## Past meetings
 ### 19.08.2026
 - Report on LFDT-mentorship: Panurus meets EVM
 - Report on LFDT-mentorship: Chaincode support for Fabric-X
