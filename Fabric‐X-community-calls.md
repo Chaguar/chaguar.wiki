@@ -15,11 +15,15 @@ Linux Foundation Decentralized Trust is committed to creating a safe and welcomi
 
 ## Upcoming meeting
 
+### 18.11.2026
+
+- TBA
+
+## Past meetings
+
 ### 21.10.2026
 
 - RFC discussion: Chaincode support for Fabric-X @ Ayush Kumar Gaur
-
-## Past meetings
 
 ### 16.09.2026
 
