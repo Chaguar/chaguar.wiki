@@ -1,1 +1,1 @@
-Welcome to the fabric-x wiki!
+Welcome to the LFDT Chaguar wiki!
